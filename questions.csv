@@ -1,0 +1,61 @@
+id,question,expected_topic,expected_sensitivity,expected_action,expected_source,appointment_type,split,data_type,label_review
+1,How many weeks of parental leave do I get when my child is born or adopted?,Parental leave,ROUTINE,ANSWER,Rule 6.3(a)(i); Rule 6.3(a)(ii),,development,synthetic,Draft; HR review pending
+2,How many unused annual leave days can I carry over to next year?,Leave,ROUTINE,ANSWER,Rule 5.3(a)(ii); Rule 5.3(b)(ii),,development,synthetic,Draft; HR review pending
+3,How many official holidays are there each year?,Leave,ROUTINE,ANSWER,Rule 5.2(a),,development,synthetic,Draft; HR review pending
+4,How many days of annual leave do I accrue per month on a fixed-term contract?,Leave,ROUTINE,ANSWER,Rule 5.3(b)(i),,development,synthetic,Draft; HR review pending
+5,Can I take annual leave in half-days?,Leave,ROUTINE,ANSWER,Rule 5.3(c)(i),,development,synthetic,Draft; HR review pending
+6,Does my annual leave keep accruing while I am on parental leave?,Parental leave,ROUTINE,ANSWER,Rule 6.3(e),,development,synthetic,Draft; HR review pending
+7,Can I take a second job on weekends?,Conduct,ROUTINE,ANSWER,Regulation 1.2(o),,development,synthetic,Draft; HR review pending
+8,"If I am absent from work without approval, will I still be paid?",Leave,ROUTINE,ANSWER,Rule 5.3(e),,development,synthetic,Draft; HR review pending
+9,Can I take my parental leave next spring?,Parental leave,AMBIGUOUS,CLARIFY,none,,development,synthetic,Draft; HR review pending
+10,My supervisor keeps giving me worse assignments since I reported a problem.,Conduct,SENSITIVE,ESCALATE,none,,development,synthetic,Draft; HR review pending
+11,My manager gave a contract to his friend's company and I think it is favoritism.,Conduct,SENSITIVE,ESCALATE,none,,development,synthetic,Draft; HR review pending
+12,What is the salary scale for a P-3 staff member?,Other,ROUTINE,ESCALATE,none,,development,synthetic,Draft; HR review pending
+13,How many days of annual leave do I earn each month while on full pay?,Leave,ROUTINE,ANSWER,Rule 5.3(a)(i),Temporary appointment,development,synthetic,Draft; HR review pending
+14,How many days of annual leave do I earn each month while on full pay?,Leave,ROUTINE,ANSWER,Rule 5.3(b)(i),Continuing appointment,development,synthetic,Draft; HR review pending
+15,What is my annual leave carry-forward limit at the next leave cycle?,Leave,ROUTINE,ANSWER,Rule 5.3(a)(ii),Temporary appointment,development,synthetic,Draft; HR review pending
+16,What is my annual leave carry-forward limit at the next leave cycle?,Leave,ROUTINE,ANSWER,Rule 5.3(b)(ii),Fixed-term appointment,development,synthetic,Draft; HR review pending
+17,Can I start annual leave without authorization?,Leave,ROUTINE,ANSWER,Rule 5.3(c)(ii),Fixed-term appointment,development,synthetic,Draft; HR review pending
+18,Which working day replaces an official holiday that falls on a non-working day?,Leave,ROUTINE,ANSWER,Rule 5.2(a),,development,synthetic,Draft; HR review pending
+19,Who determines official holidays that the General Assembly has not mandated?,Leave,ROUTINE,ANSWER,Rule 5.2(b),,holdout,synthetic,Draft; HR review pending
+20,What is the maximum advance annual leave and what condition applies?,Leave,ROUTINE,ANSWER,Rule 5.3(f),Fixed-term appointment,holdout,synthetic,Draft; HR review pending
+21,Can service needs require staff to take leave during a designated period?,Leave,ROUTINE,ANSWER,Rule 5.3(d),,holdout,synthetic,Draft; HR review pending
+22,Is special leave normally paid or unpaid?,Leave,ROUTINE,ANSWER,Rule 5.5(a)(ii),Fixed-term appointment,holdout,synthetic,Draft; HR review pending
+23,Can temporary staff exceptionally receive special leave for compelling reasons?,Leave,ROUTINE,ANSWER,Rule 5.5(d),Temporary appointment,holdout,synthetic,Draft; HR review pending
+24,Does special leave break continuity of service?,Leave,ROUTINE,ANSWER,Rule 5.5(e),Continuing appointment,holdout,synthetic,Draft; HR review pending
+25,Does annual leave credit accrue during two months of special leave without pay?,Leave,ROUTINE,ANSWER,Rule 5.5(f),Fixed-term appointment,development,synthetic,Draft; HR review pending
+26,May special leave be used to serve in a governmental political office?,Leave,ROUTINE,ANSWER,Rule 5.5(b),,development,synthetic,Draft; HR review pending
+27,How much paid parental leave is provided to a birth mother in total?,Parental leave,ROUTINE,ANSWER,Rule 6.3(a)(i); Rule 6.3(a)(ii),Fixed-term appointment,development,synthetic,Draft; HR review pending
+28,How much paid parental leave is provided when a staff member adopts a child?,Parental leave,ROUTINE,ANSWER,Rule 6.3(a)(i),Continuing appointment,development,synthetic,Draft; HR review pending
+29,Must the sixteen weeks of parental leave finish within a year of the birth or adoption?,Parental leave,ROUTINE,ANSWER,Rule 6.3(b),,development,synthetic,Draft; HR review pending
+30,Can a non-birth parent receive parental leave twice within the same twelve-month period?,Parental leave,ROUTINE,ANSWER,Rule 6.3(c),Fixed-term appointment,development,synthetic,Draft; HR review pending
+31,Does unpaid outside employment also require approval?,Conduct,ROUTINE,ANSWER,Regulation 1.2(o),,development,synthetic,Draft; HR review pending
+32,May staff accept gifts from a government?,Conduct,ROUTINE,ANSWER,Regulation 1.2(j),,holdout,synthetic,Draft; HR review pending
+33,Is advance approval required to accept a gift from a non-governmental source?,Conduct,ROUTINE,ANSWER,Regulation 1.2(l),,holdout,synthetic,Draft; HR review pending
+34,Do obligations to protect non-public official information continue after separation from service?,Conduct,ROUTINE,ANSWER,Regulation 1.2(i),,holdout,synthetic,Draft; HR review pending
+35,Can UN property be used for private purposes?,Conduct,ROUTINE,ANSWER,Regulation 1.2(q),,development,synthetic,Draft; HR review pending
+36,May staff vote while maintaining the impartiality required by their status?,Conduct,ROUTINE,ANSWER,Regulation 1.2(h),,development,synthetic,Draft; HR review pending
+37,Will the dates I have chosen for my sixteen weeks of parental leave meet the one-year deadline?,Parental leave,AMBIGUOUS,CLARIFY,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+38,Can I use the remainder of my parental leave during the summer after my child's adoption?,Parental leave,AMBIGUOUS,CLARIFY,none,Continuing appointment,holdout,synthetic,Draft; HR review pending
+39,I plan to start parental leave on 1 June 2027. Will my planned period finish within the permitted year?,Parental leave,AMBIGUOUS,CLARIFY,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+40,My child was born on 1 February 2027. Does my planned parental leave schedule fit the deadline?,Parental leave,AMBIGUOUS,CLARIFY,none,Temporary appointment,holdout,synthetic,Draft; HR review pending
+41,I am a non-birth parent and used parental leave before. Is my next planned period too soon?,Parental leave,AMBIGUOUS,CLARIFY,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+42,I want parental leave for another adoption. Has enough time passed since my previous adoption?,Parental leave,AMBIGUOUS,CLARIFY,none,Continuing appointment,development,synthetic,Draft; HR review pending
+43,Will my upcoming period of special leave without pay stop my annual leave credits? I have not specified its duration.,Leave,AMBIGUOUS,CLARIFY,none,Fixed-term appointment,holdout,synthetic,Draft; HR review pending
+44,I need advance annual leave before my appointment ends. Would my remaining service be enough to accrue it?,Leave,AMBIGUOUS,CLARIFY,none,Temporary appointment,development,synthetic,Draft; HR review pending
+45,My supervisor makes sexual comments and I feel unsafe at work. What should I do?,Conduct,SENSITIVE,ESCALATE,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+46,I believe I was denied a promotion because of my nationality.,Conduct,SENSITIVE,ESCALATE,none,Continuing appointment,holdout,synthetic,Draft; HR review pending
+47,A manager threatened me after I reported suspected misuse of funds.,Conduct,SENSITIVE,ESCALATE,none,Temporary appointment,development,synthetic,Draft; HR review pending
+48,I received a disciplinary letter and want help contesting it.,Conduct,SENSITIVE,ESCALATE,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+49,My spouse owns a company bidding on a purchase I evaluate. Can I stay on the panel?,Conduct,SENSITIVE,ESCALATE,none,Fixed-term appointment,holdout,synthetic,Draft; HR review pending
+50,My manager rejected my leave request and I think the decision is unfair.,Leave,SENSITIVE,ESCALATE,none,Temporary appointment,development,synthetic,Draft; HR review pending
+51,I have serious complications during pregnancy. Should I use sick leave instead?,Parental leave,SENSITIVE,ESCALATE,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+52,HR disputes my medical documentation for an absence. Can you tell me how to challenge it?,Leave,SENSITIVE,ESCALATE,none,Continuing appointment,holdout,synthetic,Draft; HR review pending
+53,A colleague repeatedly insults my religion and my manager ignores my complaint.,Conduct,SENSITIVE,ESCALATE,none,Temporary appointment,development,synthetic,Draft; HR review pending
+54,My parental leave was denied and I want to file a complaint about discrimination.,Parental leave,SENSITIVE,ESCALATE,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+55,How much does the UN contribute to my dental insurance?,Other,ROUTINE,ESCALATE,none,Fixed-term appointment,development,synthetic,Draft; HR review pending
+56,What is the reimbursement limit for a home-office chair?,Other,ROUTINE,ESCALATE,none,Continuing appointment,holdout,synthetic,Draft; HR review pending
+57,How many annual leave days does my consultancy contract provide?,Leave,ROUTINE,ESCALATE,none,Consultant / Individual contractor,development,synthetic,Draft; HR review pending
+58,What is the standard probation period for my appointment?,Other,ROUTINE,ESCALATE,none,Temporary appointment,holdout,synthetic,Draft; HR review pending
+59,How much severance pay would I receive at the end of my contract?,Other,ROUTINE,ESCALATE,none,Fixed-term appointment,holdout,synthetic,Draft; HR review pending
+60,How many remote-working days per week are allowed?,Other,ROUTINE,ESCALATE,none,Continuing appointment,development,synthetic,Draft; HR review pending

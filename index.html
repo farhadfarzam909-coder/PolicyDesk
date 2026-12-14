@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HR policy assistant</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f4f6f8; color: #182735; margin: 0; }
+    main { max-width: 760px; margin: 64px auto; padding: 32px; background: white; border-radius: 16px; }
+    h1 { margin-top: 0; } label { display: block; margin-bottom: 10px; font-weight: 600; }
+    textarea, select { box-sizing: border-box; width: 100%; padding: 12px; font: inherit; border: 1px solid #a5b2bd; border-radius: 8px; }
+    select { background: white; } .hint { color: #4a5965; font-size: 14px; margin: 8px 0 24px; }
+    button { margin-top: 14px; padding: 11px 20px; font: inherit; border: 0; border-radius: 8px; background: #214f73; color: white; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: wait; } .test { margin-top: 28px; border-top: 1px solid #dce2e7; padding-top: 16px; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; font-size: 15px; }
+    .answer { color: #146c32; font-weight: bold; } .clarify { color: #875b00; background: #fff1c2; font-weight: bold; }
+    .escalate { color: #b42318; font-weight: bold; } .error { color: #b42318; } .notice { padding: 12px; background: #edf3f7; }
+    @media (max-width: 600px) { main { margin: 16px; padding: 20px; } }
+  </style>
+</head>
+<body><main>
+  <h1>HR policy assistant</h1>
+  <p>Ask a policy question or choose a sample question below.</p>
+  <div aria-label="Sample questions">
+    <button type="button" data-question="How many official holidays are there each year?">Official holidays</button>
+    <button type="button" data-question="Can I take my parental leave next spring?">Parental leave timing</button>
+    <button type="button" data-question="My supervisor keeps giving me worse assignments since I reported a problem.">Workplace concern</button>
+  </div>
+  <p>Escalation flags a question for human support. This prototype does not contact HR.</p>
+  <form method="post">
+    <label for="appointment_type">Appointment type (optional)</label>
+    <select id="appointment_type" name="appointment_type" aria-describedby="appointment-help">
+      <option value="">Select your appointment type</option>
+      {% for option in appointment_types %}<option value="{{ option }}"{% if appointment_type == option %} selected{% endif %}>{{ option }}</option>{% endfor %}
+    </select>
+    <p id="appointment-help" class="hint">Use the type shown on your appointment or contract. Choose Not sure if you do not know. The selection provides context; it does not establish eligibility.</p>
+    <label for="question">Employee question</label>
+    <textarea id="question" name="question" rows="5" required>{{ question }}</textarea>
+    <button type="submit">Submit</button>
+  </form>
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+  {% if notice %}<p class="notice" role="status">{{ notice }}</p>{% endif %}
+  {% if response is not none %}
+  <h2>Response</h2>
+  <pre id="response">{% for text, color in parts %}<span{% if color %} class="{{ color }}"{% endif %}>{{ text }}</span>{% endfor %}</pre>
+  {% endif %}
+  <form method="post" class="test">
+    <input type="hidden" name="operation" value="test">
+    <p>Run every question in questions.csv and save results.csv.</p>
+    <button type="submit">Run test set</button>
+  </form>
+  <script>
+    document.querySelectorAll('[data-question]').forEach(button => button.addEventListener('click', () => {
+      const input = document.getElementById('question');
+      input.value = button.dataset.question;
+      input.focus();
+    }));
+    document.querySelectorAll('form').forEach(form => form.addEventListener('submit', () => {
+      document.querySelectorAll('button').forEach(button => { button.disabled = true; });
+      form.querySelector('button').textContent = 'Working…';
+    }));
+  </script>
+</main></body>
+</html>

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db
+data/
+results.csv
+.DS_Store
+*.mp4
+*.mov
+*.log
+!/Group-3-Final-Presentation.mp4
