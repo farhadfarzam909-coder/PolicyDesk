@@ -5,7 +5,7 @@ Zachary Hoffman, Damir Subkhankulov and Farhad Farzam
 
 [Presentation slides](PolicyDesk-Presentation.pptx) · [Technical Q&A](#technical-questions-from-the-presentation) · [Reflection](REFLECTION.md) · [Evaluation](#evaluation)
 
-**[Watch the final presentation](Group-3-Final-Presentation.mp4)** (MP4, 12:51). The recording shows PolicyDesk in use at 4:10. If your browser shows a file page, select **Download raw file** to watch it locally.
+**[Watch the final presentation](Group-7-Final-Presentation.mp4)** (MP4, 12:51). The recording shows PolicyDesk in use at 4:10. If your browser shows a file page, select **Download raw file** to watch it locally.
 
 ## The problem
 
